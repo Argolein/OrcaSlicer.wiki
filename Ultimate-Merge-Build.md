@@ -1,4 +1,4 @@
-Latest build for Windows and Linux: https://github.com/Argolein/OrcaSlicer/actions/runs/21589056316
+Latest build for Windows and Linux: https://github.com/Argolein/OrcaSlicer/actions/runs/21605201750
 
 Added features and fixes so far:
 
@@ -10,4 +10,5 @@ Added features and fixes so far:
 - Wipe Tower is added as an EXCLUDE_OBJECT so that Klipper's adaptive mesh bed recognises it
 - Wipe Tower fix in general when printing with mixed materials. The Slicer did mix materials in the wiper wall and ignored the set setting (e.g. only PLA, no PETG wipe tower walls)
 
-- WIP: Ported Bambu Studio feature "short travel acceleration". The threshold comes from retraction_minimum_travel (extruder/filament setting) 
+- Ported Bambu Studio feature "short travel acceleration". The threshold comes from retraction_minimum_travel (extruder/filament setting) 
+- Ported and adapted the Bambu Studio filament cooling feature "Consistent Surface layer-cooling logic"
