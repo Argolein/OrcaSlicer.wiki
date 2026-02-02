@@ -1,3 +1,5 @@
+Latest build for Windows and Linux: https://github.com/Argolein/OrcaSlicer/actions/runs/21589056316
+
 Add features and fixes so far:
 
 - Fixed Windows Installer bug (broken drag & drop and bad performance in general)
