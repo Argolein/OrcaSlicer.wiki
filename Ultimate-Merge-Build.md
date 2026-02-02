@@ -1,6 +1,6 @@
 Latest build for Windows and Linux: https://github.com/Argolein/OrcaSlicer/actions/runs/21589056316
 
-Add features and fixes so far:
+Added features and fixes so far:
 
 - Fixed Windows Installer bug (broken drag & drop and bad performance in general)
 - Ported Bambu Studio Improved Interface Layer Feature for mixed materials + added "cooldown" option so that the print temperature gets set at the beginning of the wipe tower:
