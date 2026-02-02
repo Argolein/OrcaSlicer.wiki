@@ -9,3 +9,5 @@ Add features and fixes so far:
 
 - Wipe Tower is added as an EXCLUDE_OBJECT so that Klipper's adaptive mesh bed recognises it
 - Wipe Tower fix in general when printing with mixed materials. The Slicer did mix materials in the wiper wall and ignored the set setting (e.g. only PLA, no PETG wipe tower walls)
+
+- WIP: Ported Bambu Studio feature "short travel acceleration". The threshold comes from retraction_minimum_travel (extruder/filament setting) and is compared as follows: travel.length() < scale_(EXTRUDER_CONFIG(retraction_minimum_travel))
