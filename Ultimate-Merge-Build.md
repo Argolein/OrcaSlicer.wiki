@@ -1,4 +1,4 @@
-Add features, fixes so far:
+Add features and fixes so far:
 
 - Fixed Windows Installer bug (broken drag & drop and bad performance in general)
 - Ported Bambu Studio Improved Interface Layer Feature for mixed materials + added "cooldown" option so that the print temperature gets set at the beginning of the wipe tower:
