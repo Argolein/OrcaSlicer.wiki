@@ -1,0 +1,9 @@
+Add features, fixes so far:
+
+- Fixed Windows Installer bug (broken drag & drop and bad performance in general)
+- Ported Bambu Studio Improved Interface Layer Feature for mixed materials + added "cooldown" option so that the print temperature gets set at the beginning of the wipe tower:
+<img width="441" height="402" alt="image" src="https://github.com/user-attachments/assets/29ea4c97-3f30-4584-83b1-39480d8b4811" />
+<img width="658" height="452" alt="image" src="https://github.com/user-attachments/assets/52b8b751-2caa-45ba-a869-d285ba68eaaa" />
+
+- Wipe Tower is added as an EXCLUDE_OBJECT so that Klipper's adaptive mesh bed recognises it
+- Wipe Tower fix in general when printing with mixed materials. The Slicer did mix materials in the wiper wall and ignored the set setting (e.g. only PLA, no PETG wipe tower walls)
