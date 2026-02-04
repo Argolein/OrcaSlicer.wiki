@@ -13,4 +13,4 @@ Added features and fixes so far:
 - Ported Bambu Studio feature "short travel acceleration". The threshold comes from retraction_minimum_travel (extruder/filament setting) 
 - Ported and adapted the Bambu Studio filament cooling feature "Consistent Surface layer-cooling logic"
 
-- Added Sync Option to choose between Sync all or sync filament color only
+- Added Sync Option to choose between Sync all or sync filament color only (Preferences -> Online)
