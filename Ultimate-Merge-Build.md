@@ -1,4 +1,4 @@
-Latest build for Windows and Linux: https://github.com/Argolein/OrcaSlicer/actions/runs/21621384653
+Latest build for Windows and Linux: https://github.com/Argolein/OrcaSlicer/actions/runs/21671856138
 
 Added features and fixes so far:
 
