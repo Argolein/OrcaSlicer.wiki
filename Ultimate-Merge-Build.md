@@ -11,6 +11,6 @@ Added features and fixes so far:
 - Wipe Tower fix in general when printing with mixed materials. The Slicer did mix materials in the wiper wall and ignored the set setting (e.g. only PLA, no PETG wipe tower walls)
 
 - Ported Bambu Studio feature "short travel acceleration". The threshold comes from retraction_minimum_travel (extruder/filament setting) 
-- Ported and adapted the Bambu Studio filament cooling feature "Consistent Surface layer-cooling logic"
+- Ported and adapted the Bambu Studio filament cooling feature "Consistent Surface layer-cooling logic" (Filament cooling setting)
 
 - Added Sync Option to choose between Sync all or sync filament color only (Preferences -> Online)
