@@ -14,3 +14,5 @@ Added features and fixes so far:
 - Ported and adapted the Bambu Studio filament cooling feature "Consistent Surface layer-cooling logic" (Filament cooling setting)
 
 - Added Sync Option to choose between Sync all or sync filament color only (Preferences -> Online)
+
+- Fixed "AMS" Filament Mapping for tool changers (more than 2 tools)
